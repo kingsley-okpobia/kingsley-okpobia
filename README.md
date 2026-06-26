@@ -18,7 +18,7 @@ With deep domain expertise across machine learning lifecycles, marketplace perfo
 
 * **[PrivacyGuard UI](https://github.com/kingsley-okpobia/privacyguard):** Product Lead and architect for a secure, local-first dataset sanitization platform. Scoped and engineered a zero-config, entirely client-side web framework to handle high-speed multilingual PII redaction, specifically designed to interface with local MoE (Mixture-of-Experts) models to satisfy strict enterprise data compliance frameworks.
 * **Deep Learning Optimization:** Developing and tuning neural network pipelines, performance auditing, and exploratory feature engineering via [Kaggle](https://github.com/kingsley-okpobia/Kaggle) and specialized [Deep Learning](https://github.com/kingsley-okpobia/Deep-Learning-) research environments to keep my technical intuition razor-sharp.
-* **Algorithmic Fundamentals:** Maintaining an acute command of system optimization, logic parsing, and core problem-solving structures through active algorithmic execution in [LeetCode](https://github.com/kingsley-okpobia/LeetCode).
+
 
 ---
 
