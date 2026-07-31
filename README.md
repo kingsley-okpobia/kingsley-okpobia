@@ -1,55 +1,61 @@
-# Hi there, I'm Kingsley Okpobia! 👋
+# Hi there, I'm Kingsley Okpobia 👋
 
-I am a **Senior / Principal Technical Product Manager** specializing in AI/ML Infrastructure, Data Platforms, and Zero-Trust Privacy Governance. I operate at the intersection of complex algorithmic architectures and high-impact product strategy—translating heavy system constraints into scalable, enterprise-grade data products.
+I'm a **Supply Chain & Operations Leader** with 15+ years running global logistics, manufacturing, and fulfillment operations — at P&G plants, Amazon distribution centers, and a $4B Maersk contract logistics platform spanning 30 countries. Over the last few years I've paired that operating experience with hands-on AI/ML and data engineering skills, so I can build the systems that solve the problems I used to solve with spreadsheets and SOPs.
 
-With deep domain expertise across machine learning lifecycles, marketplace performance, and data compliance, I specialize in de-risking high-uncertainty technical roadmaps and alignment across cross-functional engineering organizations.
-
----
-
-## 🏛️ Product Leadership & The Technical Lever
-
-> **Architecting Through Prototyping:** I don't just write PRDs; I build high-fidelity technical proofs-of-concept to map data-dense workflows, audit architectural boundaries, and validate technical viability early. This hands-on capability compresses product discovery cycles, accurately scales engineering velocity, and eliminates cross-functional friction before lines of production code are ever written.
-> 
-> **AI/ML Governance:** As privacy regulations scale, I focus on building data platforms that treat security and localization as core product capabilities, ensuring high-speed data sanitization doesn't degrade statistical model utility for downstream LLM/MoE training.
+I'm not a technologist who learned supply chain — I'm a supply chain operator who went and learned the technology, because the constraints (regulated environments, plant floors, DC throughput, 3PL networks) are things I've lived, not studied.
 
 ---
 
-## 🚀 Active Initiatives & Architecture Spikes
+## 🏭 The Journey
 
-* **[PrivacyGuard UI](https://github.com/kingsley-okpobia/privacyguard):** Product Lead and architect for a secure, local-first dataset sanitization platform. Scoped and engineered a zero-config, entirely client-side web framework to handle high-speed multilingual PII redaction, specifically designed to interface with local MoE (Mixture-of-Experts) models to satisfy strict enterprise data compliance frameworks.
-* **Deep Learning Optimization:** Developing and tuning neural network pipelines, performance auditing, and exploratory feature engineering via [Kaggle](https://github.com/kingsley-okpobia/Kaggle) and specialized [Deep Learning](https://github.com/kingsley-okpobia/Deep-Learning-) research environments to keep my technical intuition razor-sharp.
+**P&G (2010–2017) → Amazon (2017–2023) → Maersk (2023–2026)**
 
+- **P&G** — Ran end-to-end S&OP across Customer Service, Demand & Supply Planning, Transportation, and DC operations, working directly with global manufacturing plants inside SAP. Drove an 8% Case Fill Rate improvement and 36% reduction in month-end inventory across 3PL partners.
+- **Amazon (Inventory & Supply Chain Ops)** — Led the zero-to-one launch of Amazon Fresh Just Walk Out stores across 32 locations: inbound/outbound transportation networks, inventory ramp, and cross-functional operational readiness.
+- **Amazon (Technical Product Manager)** — Moved into building the software that runs fulfillment operations at scale — redesigning backend logic across a 0.5B-weekly-unit portfolio and shipping guided replenishment tools that moved real DC efficiency numbers.
+- **Maersk** — Owned product strategy for a $4B WMS platform across 30 countries, including regulated pharma logistics customers. Designed a multi-agent LLM system to automate operational workflows, deployed edge IoT asset tracking to cut $60M+ in network loss events, and drove an 83% reduction in system incidents protecting 120K+ peak daily orders.
 
----
-
-## 🛠️ Executive Core Toolkit
-
-### 🎯 Strategic Product Management
-* **Platform & Data Strategy:** Product Requirements Governance (PRDs), Multi-Quarter Roadmap Orchestration, Platform Ecosystem Architecture, and Marketplace Performance Dynamics.
-* **UX for Data Systems:** Designing complex, data-dense enterprise dashboards, live diff-preview paradigms, and policy/allowlist rule engine configurations.
-
-### 💻 Deep Technical Execution (The Multiplier)
-* **Data Engineering & AI/ML:** Python, Jupyter, Neural Network Workflows, Complex Regular Expression Engines, and Data Integrity Evaluation.
-* **Web & Client Architecture:** TypeScript, React, Tailwind CSS, Local-First State Management, and Stateless Client-Side Parsing.
+The common thread: root cause analysis, Lean/Six Sigma discipline, and translating ambiguous operational problems into governed programs with measurable cost, speed, and reliability outcomes — whether the tool is a value stream map or a multi-agent AI system.
 
 ---
 
-## 🤝 Executive Network
+## 🧭 Where I Operate
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/kingsley-o-41818838)
-* 🌐 [GitHub Space](https://github.com/kingsley-okpobia)
+**Supply Chain & Manufacturing Operations**
+WMS / TMS / MES implementation · S&OP and demand-supply planning · DC fulfillment and network design · 3PL integration · transportation & logistics · Lean/Six Sigma, Kaizen, value stream mapping · vendor and contract management · plant/manufacturing interface (IT/OT-adjacent, SAP)
+
+**AI & Intelligent Systems (applied to operations, not in the abstract)**
+Multi-agent system design, LLM orchestration, agentic frameworks, RAG, anomaly detection and predictive monitoring for operational reliability, IoT-driven asset tracking and analytics, PyTorch/TensorFlow
+
+**Program & Product Leadership**
+Global multi-site program delivery, roadmap and OKR governance, stage-gate processes, P&L ownership, executive stakeholder alignment across engineering, operations, quality, and business
+
+**Data & Cloud**
+Python, advanced SQL, ETL pipelines, Tableau, AWS/Azure/GCP, API architecture, data modeling
+
+---
+
+## 🚀 Active Technical Work
+
+Keeping the technical edge sharp isn't a side hobby — it's what lets me pressure-test AI/automation designs against real operational failure modes instead of theory.
+
+- **[PrivacyGuard UI](https://github.com/kingsley-okpobia/privacyguard)** — Local-first, client-side dataset sanitization tool for high-speed multilingual PII redaction, built to interface with local MoE models under enterprise data-compliance constraints.
+- **[Deep Learning](https://github.com/kingsley-okpobia/Deep-Learning-) / [Kaggle](https://github.com/kingsley-okpobia/Kaggle)** — Ongoing neural network and feature engineering work to stay current on the AI tooling that's increasingly load-bearing in supply chain systems (demand forecasting, anomaly detection, agent orchestration).
+
+---
+
+## 🎯 What I'm Looking For
+
+Supply chain and operations leadership roles — program management, planning, and enterprise operations — where deep AI fluency is a differentiator, not the job description. Comfortable owning ambiguous, cross-functional problems end-to-end: from the plant floor or DC to the executive roadmap.
+
+---
+
+## 🤝 Let's Connect
+
+
+* 📧 kingsleyokpobia@gmail.com
+* 🌐 [GitHub](https://github.com/kingsley-okpobia)
 
 <!--
 **kingsley-okpobia/kingsley-okpobia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
